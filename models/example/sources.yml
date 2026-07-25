@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: citibike
+    description: Raw Citi Bike trip data
+    database: BIKES
+    schema: BIKES_SCHEMA
+    tables:
+      - name: BIKES
+        description: Staging table for raw Citi Bike trip data
