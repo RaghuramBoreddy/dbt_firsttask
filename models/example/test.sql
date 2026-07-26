@@ -1,3 +1,3 @@
-select * from {{ source('citibike', 'BIKES') }}
+select * from {{ source('BIKES', 'BIKES') }}
 
-limit 10
+

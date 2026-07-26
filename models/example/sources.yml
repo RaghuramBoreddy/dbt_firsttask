@@ -1,7 +1,7 @@
 version: 2
 
 sources:
-  - name: citibike
+  - name: BIKES
     description: Raw Citi Bike trip data
     database: BIKES
     schema: BIKES_SCHEMA
